@@ -44,7 +44,6 @@ fun inspectValue(value: Any?) {
 fun recursive(): Int = recursive() + 1 // для StackOverflowError в задании 9
 
 
-// ============================ ОДИН MAIN ================================
 fun main() {
     println("========== Задание 9 ==========")
 
